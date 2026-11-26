@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberGuard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CyberGuard</h1>
+        <p>Siber Güvenlik Kontrol Merkezi</p>
+    </header>
+
+    <main>
+        <section class="panel">
+            <h2>Şifre Güvenlik Analizi</h2>
+            <p>Şifrenizin güvenliğini kontrol edin.</p>
+
+            <input type="password" id="password"
+            placeholder="Şifrenizi girin">
+
+            <button onclick="checkPassword()">
+                Şifreyi Analiz Et
+            </button>
+
+            <p id="passwordResult"></p>
+        </section>
+
+        <section class="panel">
+            <h2>Bağlantı Güvenlik Analizi</h2>
+            <p>Şüpheli bağlantıları kontrol edin.</p>
+
+            <input type="text" id="url"
+            placeholder="https://ornek.com">
+
+            <button onclick="checkURL()">
+                Bağlantıyı Analiz Et
+            </button>
+z
+            <p id="urlResult"></p>
+        </section>
+
+        <section class="panel">
+            <h2>Siber Güvenlik Bilgisi</h2>
+            <p>
+                Şüpheli bağlantılara tıklamayın.
+                Şifrelerinizi kimseyle paylaşmayın.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>CyberGuard | Siber Güvenlik Projesi</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,495 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #101827;
+    color: white;
+}
+
+header {
+    background-color: #172438;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    color: #00d4ff;
+    margin-bottom: 10px;
+}
+
+main {
+    width: 90%;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.panel {
+    background-color: #1c2b40;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.panel h2 {
+    color: #00d4ff;
+    margin-bottom: 12px;
+}
+
+.panel p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #52647a;
+    border-radius: 6px;
+    background-color: #101827;
+    color: white;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #00a8cc;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #007f9b;
+}
+
+#passwordResult,
+#urlResult {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #9baec4;
+}
+/* CYBERGUARD MODERN TASARIM */
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    background: #111d30;
+    padding: 30px 20px;
+    border-right: 1px solid #263750;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 55px;
+    color: white;
+}
+
+.logo i {
+    color: #00c8ff;
+    margin-right: 8px;
+}
+
+.blue {
+    color: #00c8ff;
+}
+
+.menu-title {
+    color: #71849f;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nav-link {
+    color: #a8b7ca;
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 8px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: #173b59;
+    color: #00c8ff;
+}
+
+.sidebar-bottom {
+    margin-top: 70px;
+}
+
+.status-box {
+    background: #1b2c42;
+    padding: 15px;
+    border-radius: 10px;
+    color: #42d9a0;
+}
+
+.status-box small {
+    display: block;
+    color: #8498b2;
+    margin-top: 8px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #42d9a0;
+    border-radius: 50%;
+    margin-right: 7px;
+}
+
+.main-content {
+    flex: 1;
+    padding: 35px;
+    min-width: 0;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.welcome {
+    color: #00c8ff;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.topbar h1 {
+    margin-top: 8px;
+    font-size: 27px;
+}
+
+.user-area {
+    color: #aabbd0;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.user-area i {
+    font-size: 27px;
+    color: #00c8ff;
+}
+
+.hero {
+    background: linear-gradient(120deg, #173b59, #14243d);
+    border: 1px solid #24506c;
+    border-radius: 16px;
+    padding: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.hero-label {
+    color: #00d4ff;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.hero h2 {
+    font-size: 34px;
+    margin: 20px 0;
+}
+
+.hero h2 span {
+    color: #00c8ff;
+}
+
+.hero p {
+    color: #a9bbd0;
+    line-height: 1.7;
+}
+
+.hero-icon {
+    font-size: 100px;
+    color: #00c8ff;
+    opacity: 0.8;
+    padding: 20px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.stat-card,
+.analysis-card,
+.info-card {
+    background: #1b2b40;
+    border: 1px solid #293d56;
+    border-radius: 12px;
+    padding: 23px;
+    margin-bottom: 20px;
+}
+
+.stat-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.blue-bg {
+    background: #173f5b;
+    color: #00c8ff;
+}
+
+.purple-bg {
+    background: #382d59;
+    color: #b69cff;
+}
+
+.green-bg {
+    background: #19483e;
+    color: #42d9a0;
+}
+
+.stat-card p {
+    color: #a6b6ca;
+    font-size: 14px;
+}
+
+.stat-card h3 {
+    font-size: 23px;
+    margin: 8px 0;
+}
+
+.stat-card small {
+    color: #8498b2;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.heading-icon {
+    background: #173f5b;
+    color: #00c8ff;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.purple-icon {
+    background: #382d59;
+    color: #b69cff;
+}
+
+.section-heading h2 {
+    font-size: 19px;
+    margin-bottom: 6px;
+}
+
+.section-heading p {
+    color: #91a4bd;
+    font-size: 13px;
+}
+
+.analysis-card label {
+    display: block;
+    margin-bottom: 10px;
+    color: #c1cfdf;
+    font-size: 14px;
+}
+
+.analysis-card input {
+    background: #101c2e;
+    border: 1px solid #344a64;
+    color: white;
+}
+
+.analysis-card button {
+    background: #008fbd;
+    padding: 12px 20px;
+    transition: 0.3s;
+}
+
+.analysis-card button:hover {
+    background: #00b8ed;
+}
+
+.info-card {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    color: #00c8ff;
+}
+
+.info-card p {
+    color: #a9bbd0;
+    margin-top: 8px;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    color: #71849f;
+    font-size: 12px;
+    padding: 20px;
+}
+
+@media (max-width: 850px) {
+    .sidebar {
+        width: 190px;
+        min-width: 190px;
+        padding: 20px 12px;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-icon {
+        font-size: 60px;
+    }
+}
+
+@media (max-width: 600px) {
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .logo {
+        margin-bottom: 20px;
+    }
+
+    .sidebar-bottom {
+        margin-top: 20px;
+    }
+
+    .hero {
+        padding: 22px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .hero-icon {
+        display: none;
+    }
+
+    .topbar h1 {
+        font-size: 22px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
